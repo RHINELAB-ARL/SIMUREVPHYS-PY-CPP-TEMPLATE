@@ -1,0 +1,24 @@
+# ==============================================================================
+# Relativistic Physics & Numerical Relativity Python Stack
+# ==============================================================================
+
+# --- Core Numerical, Symbolic & Units ---
+numpy>=1.26,<3.0
+scipy>=1.12
+sympy>=1.13
+numba>=0.60
+astropy>=6.1
+
+# --- General Relativity & Numerical Relativity Toolkits ---
+einsteinpy>=0.5
+nrpy>=2.0
+kuibit>=1.5
+
+# --- Data I/O, 3D Visualization & Notebooks ---
+h5py>=3.11
+matplotlib>=3.8
+plotly>=5.20
+pyvista>=0.44
+pytest>=8.3
+jupyterlab>=4.2
+ipykernel>=6.29
